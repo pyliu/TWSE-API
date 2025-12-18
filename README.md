@@ -1,6 +1,3 @@
----
-
-````markdown
 # Taiwan Stock Price API
 
 這是一個簡單的 **台灣股價查詢 API**，透過 TWSE/MOTC 的公開資料抓取股票資訊，並內建 **快取機制**，減少對 TWSE 的請求次數。
