@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虛擬環境
+venv/
+env/
+ENV/
+.venv/
+
+# 日誌檔案
+*.log
+
+# FastAPI / Uvicorn 自動產生檔案
+*.sqlite3
+*.db
+
+# Cache / temporary files
+*.cache
+*.tmp
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+
+# Pipenv / Poetry
+Pipfile.lock
+poetry.lock
+
+# Pytest / testing cache
+.pytest_cache/
+.cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+
+# MyPy
+.mypy_cache/
+.dmypy.json
