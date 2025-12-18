@@ -1,5 +1,3 @@
-當然可以！下面我幫你整理一份完整的 `README.md` 範例，適合放到 GitHub 上，直接配合你目前的 FastAPI + Cache API 專案使用。
-
 ---
 
 ````markdown
